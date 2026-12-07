@@ -1,0 +1,22 @@
+{
+  "name": "UniMaster",
+  "short_name": "UniMaster",
+  "description": "Master Your University Courses. Get Ready for Final Examinations.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#00c9a7",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
